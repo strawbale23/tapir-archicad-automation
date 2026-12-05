@@ -1,0 +1,507 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-05T12:04:42Z",
+ "months": [
+  {
+   "month": "2022-07",
+   "commits": 19
+  },
+  {
+   "month": "2022-08",
+   "commits": 3
+  },
+  {
+   "month": "2022-09",
+   "commits": 36
+  },
+  {
+   "month": "2022-10",
+   "commits": 11
+  },
+  {
+   "month": "2022-11",
+   "commits": 16
+  },
+  {
+   "month": "2022-12",
+   "commits": 5
+  },
+  {
+   "month": "2023-01",
+   "commits": 7
+  },
+  {
+   "month": "2023-02",
+   "commits": 9
+  },
+  {
+   "month": "2023-03",
+   "commits": 10
+  },
+  {
+   "month": "2023-04",
+   "commits": 12
+  },
+  {
+   "month": "2023-05",
+   "commits": 1
+  },
+  {
+   "month": "2023-06",
+   "commits": 0
+  },
+  {
+   "month": "2023-07",
+   "commits": 0
+  },
+  {
+   "month": "2023-08",
+   "commits": 0
+  },
+  {
+   "month": "2023-09",
+   "commits": 6
+  },
+  {
+   "month": "2023-10",
+   "commits": 7
+  },
+  {
+   "month": "2023-11",
+   "commits": 0
+  },
+  {
+   "month": "2023-12",
+   "commits": 0
+  },
+  {
+   "month": "2024-01",
+   "commits": 4
+  },
+  {
+   "month": "2024-02",
+   "commits": 9
+  },
+  {
+   "month": "2024-03",
+   "commits": 0
+  },
+  {
+   "month": "2024-04",
+   "commits": 0
+  },
+  {
+   "month": "2024-05",
+   "commits": 0
+  },
+  {
+   "month": "2024-06",
+   "commits": 2
+  },
+  {
+   "month": "2024-07",
+   "commits": 14
+  },
+  {
+   "month": "2024-08",
+   "commits": 20
+  },
+  {
+   "month": "2024-09",
+   "commits": 22
+  },
+  {
+   "month": "2024-10",
+   "commits": 32
+  },
+  {
+   "month": "2024-11",
+   "commits": 28
+  },
+  {
+   "month": "2024-12",
+   "commits": 2
+  },
+  {
+   "month": "2025-01",
+   "commits": 12
+  },
+  {
+   "month": "2025-02",
+   "commits": 3
+  },
+  {
+   "month": "2025-03",
+   "commits": 3
+  },
+  {
+   "month": "2025-04",
+   "commits": 27
+  },
+  {
+   "month": "2025-05",
+   "commits": 39
+  },
+  {
+   "month": "2025-06",
+   "commits": 32
+  },
+  {
+   "month": "2025-07",
+   "commits": 38
+  },
+  {
+   "month": "2025-08",
+   "commits": 32
+  },
+  {
+   "month": "2025-09",
+   "commits": 9
+  },
+  {
+   "month": "2025-10",
+   "commits": 7
+  },
+  {
+   "month": "2025-11",
+   "commits": 54
+  },
+  {
+   "month": "2025-12",
+   "commits": 34
+  },
+  {
+   "month": "2026-01",
+   "commits": 10
+  },
+  {
+   "month": "2026-02",
+   "commits": 28
+  },
+  {
+   "month": "2026-03",
+   "commits": 8
+  },
+  {
+   "month": "2026-04",
+   "commits": 6
+  },
+  {
+   "month": "2026-05",
+   "commits": 48
+  },
+  {
+   "month": "2026-06",
+   "commits": 67
+  },
+  {
+   "month": "2026-07",
+   "commits": 93
+  },
+  {
+   "month": "2026-08",
+   "commits": 70
+  },
+  {
+   "month": "2026-09",
+   "commits": 65
+  },
+  {
+   "month": "2026-10",
+   "commits": 253
+  },
+  {
+   "month": "2026-11",
+   "commits": 341
+  }
+ ],
+ "totals": {
+  "commits": 1593,
+  "discordMembers": 732,
+  "participants": 60
+ },
+ "topContributors": [
+  {
+   "name": "tlorantfy",
+   "login": "tlorantfy",
+   "commits": 451,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "archispatialist",
+   "login": "archispatialist",
+   "commits": 171,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "parikshit99",
+   "login": "parikshit99",
+   "commits": 144,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "Cri5chan",
+   "login": "Cri5chan",
+   "commits": 137,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "MathiasJon",
+   "login": "MathiasJon",
+   "commits": 130,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "Viktor Kovacs",
+   "login": "kovacsv",
+   "commits": 129,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "SzamosiMate",
+   "login": "SzamosiMate",
+   "commits": 117,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "Aziz Nacer",
+   "login": "aziznacer3d-create",
+   "commits": 94,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "Ben Tristem",
+   "login": "BenTristem",
+   "commits": 90,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "weltmaister",
+   "login": "weltmaister",
+   "commits": 59,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "fuzesArch",
+   "login": "fuzesArch",
+   "commits": 54,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "grzegorzwilk",
+   "login": "grzegorzwilk",
+   "commits": 39,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "Drew Parkinson",
+   "login": "kozure-dev",
+   "commits": 32,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "Kaushik",
+   "login": "thekaushikls",
+   "commits": 31,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "cmartif",
+   "login": "cmartif",
+   "commits": 29,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "fertegi",
+   "login": "fertegi",
+   "commits": 24,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "ooki-atsufumi",
+   "login": "ooki-atsufumi",
+   "commits": 24,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "Aleš Dolenec",
+   "login": "alesdev88",
+   "commits": 20,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "Lucas Becker",
+   "login": "runxel",
+   "commits": 20,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "JBENEITEZ",
+   "login": "JBENEITEZ",
+   "commits": 16,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "bimgeek",
+   "login": "bimgeek",
+   "commits": 15,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "akunia",
+   "commits": 13,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "Kappa-lo",
+   "login": "Kappa-lo",
+   "commits": 13,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "Gigiasso",
+   "login": "Gigiasso",
+   "commits": 10,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "Sven Neumann",
+   "commits": 10,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "akakaiju",
+   "login": "akakaiju",
+   "commits": 9,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "Developer",
+   "commits": 8,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "poco2018",
+   "login": "poco2018",
+   "commits": 8,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "Barancsuk Ádám",
+   "login": "brncsk",
+   "commits": 7,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "leceta",
+   "login": "leceta",
+   "commits": 7,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "radry",
+   "login": "radry",
+   "commits": 7,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "Agnes Gaschitz",
+   "login": "Gaschitz",
+   "commits": 6,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "gabrielggordillo-boop",
+   "login": "gabrielggordillo-boop",
+   "commits": 6,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "Scott Yost",
+   "login": "Yostage",
+   "commits": 6,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "Review",
+   "commits": 4,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "Archigame",
+   "login": "Archigame",
+   "commits": 3,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "Constantin Koblmiller",
+   "login": "consier",
+   "commits": 3,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "iyur",
+   "login": "iyur",
+   "commits": 3,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "KK6877aSKJ",
+   "login": "KK6877aSKJ",
+   "commits": 3,
+   "reports": 0,
+   "tests": 0
+  },
+  {
+   "name": "agmurf",
+   "login": "agmurf",
+   "commits": 2,
+   "reports": 0,
+   "tests": 0
+  }
+ ],
+ "memberHistory": [
+  {
+   "date": "2026-12-05",
+   "members": 732
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-05T12:04:42Z",
+ "generatedAt": "2026-12-06T12:02:08Z",
  "months": [
   {
    "month": "2022-07",
@@ -218,6 +218,10 @@
  "totals": {
   "commits": 1593,
   "discordMembers": 732,
+  "discordMembersChange": {
+   "diff": 0,
+   "days": 1
+  },
   "participants": 60
  },
  "topContributors": [
@@ -501,6 +505,10 @@
  "memberHistory": [
   {
    "date": "2026-12-05",
+   "members": 732
+  },
+  {
+   "date": "2026-12-06",
    "members": 732
   }
  ]
